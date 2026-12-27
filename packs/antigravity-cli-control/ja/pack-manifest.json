@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "software_id": "antigravity-cli-control",
+  "edition": "cyberpunk",
+  "locale": "ja",
+  "name": "日本語",
+  "app_keys": 575,
+  "ext_keys": 100,
+  "files": {
+    "app-lang.json": {
+      "sha256": "b13aded3a942d6dea677d42f6a9dbc5e35a0c47956a78ecde2f58588ae958df7",
+      "bytes": 45546
+    },
+    "ext-lang.json": {
+      "sha256": "f0117ec0d1dc4b1ed37ad9e91049703d8104906e8c65491f00060cc346d8f56c",
+      "bytes": 6155
+    },
+    "default-slot-1.md": {
+      "sha256": "1bc04bd988098d8fcf0c51032634e818d3af23587426bca0a34d0ebe2bbeeed6",
+      "bytes": 13545
+    },
+    "manifest-meta.json": {
+      "sha256": "6ec374492a0d68390427c0386b80b7fa36486d79e2f1812eb607525ce6faec88",
+      "bytes": 131
+    }
+  }
+}

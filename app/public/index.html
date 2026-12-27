@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Language Installer</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-layer bg-clear" aria-hidden="true"></div>
+  <div class="bg-layer bg-blur" aria-hidden="true"></div>
+
+  <main id="welcomeView" class="view view-welcome" aria-label="Language setup">
+    <section class="lang-card" aria-labelledby="welcomeTitle">
+      <p id="welcomeEyebrow" class="eyebrow">LANGUAGE PACK SETUP</p>
+      <div class="welcome-title-row">
+        <img src="./assets/icon.png" alt="" class="welcome-icon" aria-hidden="true" draggable="false" />
+        <h1 id="welcomeTitle" class="card-title">Choose your language</h1>
+      </div>
+
+      <div class="dropdown" id="langDropdown">
+        <button
+          id="langTrigger"
+          class="lang-trigger"
+          type="button"
+          aria-haspopup="listbox"
+          aria-expanded="false"
+          aria-controls="langPopover"
+        >
+          <span class="trigger-main">
+            <span id="triggerCode" class="code-pill">en-GB</span>
+            <span id="triggerText" class="trigger-text">English (UK)</span>
+          </span>
+          <span class="trigger-caret" aria-hidden="true">&#9662;</span>
+        </button>
+
+        <div id="langPopover" class="lang-popover" hidden>
+          <div class="search-wrap">
+            <input
+              id="langSearch"
+              class="lang-search"
+              type="search"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Search language, native name, or code..."
+              aria-label="Search languages"
+            />
+          </div>
+          <ul id="langList" class="lang-list" role="listbox" aria-label="Languages"></ul>
+          <p id="langEmpty" class="lang-empty" hidden>No matching language found.</p>
+        </div>
+      </div>
+
+      <button id="continueBtn" class="btn btn-primary btn-full" type="button">
+        Continue
+      </button>
+    </section>
+  </main>
+
+  <div id="appView" class="view view-app" hidden>
+    <header class="topbar">
+      <div class="brand">
+        <img src="./assets/icon.png" alt="" class="brand-icon" aria-hidden="true" draggable="false" />
+        <span id="appTitle" class="brand-title">Language Installer</span>
+      </div>
+      <div class="topbar-actions">
+        <span id="previewBadge" class="badge badge-preview">Ready to install</span>
+        <button id="changeLangBtn" class="btn btn-outline btn-sm" type="button">
+          <span id="activeLangCode" class="code-pill code-pill-sm">en-GB</span>
+          <span id="activeLangName">English (UK)</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section id="softwareView" class="panel-wrap" aria-labelledby="catalogTitle">
+        <div class="section-head">
+          <h2 id="catalogTitle" class="section-title">Select software</h2>
+          <div class="smart-search-box">
+            <span class="search-icon" aria-hidden="true">&#128269;</span>
+            <input
+              id="softwareSearch"
+              class="smart-search-input"
+              type="text"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Smart search software or edition..."
+              aria-label="Search software"
+            />
+            <button id="softwareSearchClear" class="search-clear-btn" type="button" hidden aria-label="Clear search">&times;</button>
+          </div>
+        </div>
+        <div id="softwareGrid" class="card-grid"></div>
+        <div id="softwareEmpty" class="empty-card" hidden>
+          <p id="softwareEmptyText" class="empty-text"></p>
+          <button id="softwareEmptyReset" class="btn btn-outline btn-sm" type="button"></button>
+        </div>
+      </section>
+
+      <section id="versionsView" class="panel-wrap" hidden aria-labelledby="versionsTitle">
+        <div class="versions-nav">
+          <button id="backBtn" class="btn btn-outline btn-sm" type="button">
+            &#8592; <span id="backBtnText">Back to software</span>
+          </button>
+          <span id="targetLangChip" class="target-chip"></span>
+        </div>
+
+        <div class="section-head versions-head">
+          <div id="versionsLogoSlot" class="app-logo-slot app-logo-lg" aria-hidden="true"></div>
+          <div class="versions-head-text">
+            <h2 id="versionsTitle" class="section-title"></h2>
+            <p id="versionsSub" class="section-sub"></p>
+          </div>
+        </div>
+
+        <div id="targetBar" class="target-bar">
+          <div class="target-info">
+            <div class="target-top">
+              <span id="targetFolderLabel" class="target-label">Target folder</span>
+              <span id="targetLayoutBadge" class="badge badge-muted" hidden></span>
+              <span id="targetCurrentLang" class="target-current" hidden></span>
+            </div>
+            <code id="targetPathText" class="target-path">—</code>
+          </div>
+          <button id="browseTargetBtn" class="btn btn-outline btn-sm" type="button">Change folder...</button>
+        </div>
+
+        <div id="statusBanner" class="status-banner" role="status" hidden></div>
+        <div id="versionsGrid" class="card-grid"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <img
+        src="./assets/author-logo-dark.png"
+        alt="Vestormer"
+        class="footer-logo"
+        width="20"
+        height="20"
+        draggable="false"
+      />
+      <span id="footerCredit" class="footer-credit">Developed by Vestormer</span>
+    </footer>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

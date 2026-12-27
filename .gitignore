@@ -1,0 +1,14 @@
+Backup/
+Backup_*/
+node_modules/
+app/.runtime/
+Language Installer.lnk
+packs/.audit-progress.json
+packs/.audit-report.json
+packs/Batch-i18n-40-Context.md
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.bak
