@@ -1,35 +1,63 @@
-<div align="center">
-  <img src="app/public/assets/author-logo-dark.png" alt="Vestormer Logo" width="72" />
-  <h1>Language Installer VES</h1>
-  <p><strong>Công cụ cài đặt và chuyển đổi đa ngôn ngữ cho phần mềm — hỗ trợ dịch giao diện sang nhiều ngôn ngữ khác nhau.</strong></p>
+# Language Installer VES
 
-  <p>
-    <img src="https://img.shields.io/badge/version-v1.0.0-00e5ff?style=flat-square" alt="v1.0.0" />
-    <img src="https://img.shields.io/badge/languages-42%20packs-22c55e?style=flat-square" alt="42 Languages" />
-    <img src="https://img.shields.io/badge/works%20with-Antigravity--CLI--Control-7c3aed?style=flat-square" alt="Works with Antigravity CLI Control" />
-    <img src="https://img.shields.io/badge/platform-Windows-0078D6?style=flat-square" alt="Windows" />
-  </p>
-</div>
+**🇺🇸 English** | [🇻🇳 Tiếng Việt](./README.vi.md)
 
-> **Liên kết tích hợp:**
-> Công cụ này đi chung và hỗ trợ cài gói ngôn ngữ trực tiếp cho **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** (cùng khả năng mở rộng gói ngôn ngữ cho các ứng dụng khác).
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+![Version: v1.0.0](https://img.shields.io/badge/Version-v1.0.0-00E5FF.svg)
+![Languages: 42 Packs](https://img.shields.io/badge/Languages-42%20Packs-22C55E.svg)
+![Works with: Antigravity CLI Control](https://img.shields.io/badge/Works%20with-Antigravity%20CLI%20Control-7C3AED.svg)
+![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6.svg)
 
----
+A lightweight, zero-dependency **multi-language installer & translator** for desktop software — capable of translating app interfaces into almost any language.
 
-## Tính năng chính
-
-- **Dịch phần mềm sang đa dạng ngôn ngữ:** Hỗ trợ chuyển đổi giao diện ứng dụng sang hầu hết các ngôn ngữ phổ biến; đi kèm sẵn **42 gói ngôn ngữ** cho [Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control) (`vi`, `en-US`, `en-GB`, `ja`, `ko`, `zh-CN`, `zh-TW`, `fr`, `de`, `es`, `ru`, `th`, `hi`, `ar`, `pt-BR`, `pt-PT`, v.v.).
-- **Đồng bộ trọn bộ giao diện & tệp `.md` thông minh:** Cài đặt đồng bộ cả tệp ngôn ngữ ứng dụng/Extension lẫn tệp quy trình `.md` mặc định theo đúng ngôn ngữ đã chọn.
-- **Gọn nhẹ, không phụ thuộc thư viện ngoài:** Chạy thuần **Node.js ESM** (không cần cài thêm gói `npm` nặng), thao tác nhanh qua giao diện web cục bộ.
-- **Cấu trúc gói mở rộng (`packs/`):** Dễ dàng bổ sung ngôn ngữ mới hoặc tạo gói dịch cho phần mềm khác theo hướng dẫn tại `packs/TEMPLATE-GUIDE.md`.
+> [!IMPORTANT]
+> **Integrated Companion Tool:** Ships with **42 built-in language packs** specifically tailored for **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)**, while supporting extensible language packs for other apps via `packs/`.
 
 ---
 
-## Bắt đầu nhanh
+## ✨ Key Features
 
-1. Tải mã nguồn về máy (yêu cầu Windows & Node.js):
+- **Multi-Language Software Translation:** Switch application interfaces into a wide range of languages effortlessly; includes **42 pre-built language packs** for **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** (`vi`, `en-US`, `en-GB`, `ja`, `ko`, `zh-CN`, `zh-TW`, `fr`, `de`, `es`, `ru`, `th`, `hi`, `ar`, `pt-BR`, `pt-PT`, and more).
+- **Synchronized UI & Smart `.md` Packs:** Installs matching locale files across the Dashboard, Chrome Extension, and default smart `.md` workflow templates in one step.
+- **Zero External Dependencies:** Powered by pure **Node.js ESM** (no heavy `npm install` required) with a clean local web installer interface.
+- **Extensible Pack Structure (`packs/`):** Easily add new languages or create translation packs for other applications following `packs/TEMPLATE-GUIDE.md`.
+
+---
+
+## 💻 System Requirements
+
+- **OS:** Windows 10 / 11 (64-bit)
+- **Runtime:** Node.js (ESM)
+- **Target App:** **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** (or any compatible app using the `packs/` template)
+
+---
+
+## 🚀 Quick Start (Windows)
+
+1. Clone this repository:
    ```powershell
    git clone https://github.com/Vestormer/Language-Installer-VES.git
    ```
-2. Khởi chạy **`app/Start.vbs`** hoặc **`app/Launch.cmd`** (hoặc `npm --prefix app start`).
-3. Chọn thư mục cài đặt của **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** và ngôn ngữ muốn áp dụng trên giao diện trình cài đặt.
+2. Launch **`app/Start.vbs`** or **`app/Launch.cmd`** (or run `npm --prefix app start`).
+3. Select your **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** installation folder and pick the target language in the installer UI.
+
+---
+
+## 🔒 Security & Privacy
+
+- **100% Local File Operation:** Applies language packs directly on your machine with zero telemetry, zero analytics, and zero external data collection.
+- **Clean Repository:** Local runtime files (`app/.runtime/`), shortcuts, audit caches, and `Backup/` are excluded via `.gitignore`.
+
+---
+
+## 📜 Credits & License
+
+- **License:** [MIT License](./LICENSE) — `Copyright (c) 2026 Vestormer`
+- **Architecture:** Zero-dependency **Node.js ESM** local multi-language installer built for **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** and extensible desktop apps.
+- **Disclaimer & Trademarks:** Independent community open-source project; not affiliated with, endorsed by, or sponsored by Google or Antigravity. Provided **"AS IS"** under the MIT License. *Windows and Node.js are trademarks of their respective owners.*
+
+<p align="center">
+  <img src="./assets/logo.png" width="96" alt="Vestormer Logo" />
+  <br />
+  <sub>Built with passion by Vestormer · MIT License</sub>
+</p>
