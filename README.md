@@ -8,6 +8,10 @@
 ![Works with: Antigravity CLI Control](https://img.shields.io/badge/Works%20with-Antigravity%20CLI%20Control-7C3AED.svg)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6.svg)
 
+<p align="center">
+  <img src="./assets/banner.png" width="760" alt="Language Installer VES" />
+</p>
+
 A lightweight, zero-dependency **multi-language installer & translator** for desktop software — capable of translating app interfaces into almost any language.
 
 > [!IMPORTANT]

@@ -8,6 +8,10 @@
 ![Works with: Antigravity CLI Control](https://img.shields.io/badge/Works%20with-Antigravity%20CLI%20Control-7C3AED.svg)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6.svg)
 
+<p align="center">
+  <img src="./assets/banner.png" width="760" alt="Language Installer VES" />
+</p>
+
 **Công cụ cài đặt và chuyển đổi đa ngôn ngữ** gọn nhẹ, không phụ thuộc thư viện ngoài — hỗ trợ dịch giao diện phần mềm sang đa dạng ngôn ngữ khác nhau.
 
 > [!IMPORTANT]
