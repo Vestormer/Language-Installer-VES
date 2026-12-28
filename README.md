@@ -3,7 +3,7 @@
 **🇺🇸 English** | [🇻🇳 Tiếng Việt](./README.vi.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-![Version: v1.0.0](https://img.shields.io/badge/Version-v1.0.0-00E5FF.svg)
+![Version: v1.0.1](https://img.shields.io/badge/Version-v1.0.1-00E5FF.svg)
 ![Languages: 42 Packs](https://img.shields.io/badge/Languages-42%20Packs-22C55E.svg)
 ![Works with: Antigravity CLI Control](https://img.shields.io/badge/Works%20with-Antigravity%20CLI%20Control-7C3AED.svg)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6.svg)
@@ -42,7 +42,7 @@ A lightweight, zero-dependency **multi-language installer & translator** for des
    ```powershell
    git clone https://github.com/Vestormer/Language-Installer-VES.git
    ```
-2. Launch **`app/Start.vbs`** or **`app/Launch.cmd`** (or run `npm --prefix app start`).
+2. Launch **`Language Installer.exe`** (or fallback via **`app/Start.vbs`** / **`app/Launch.cmd`** / `npm --prefix app start`).
 3. Select your **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** installation folder and pick the target language in the installer UI.
 
 ---

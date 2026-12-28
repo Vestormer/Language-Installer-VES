@@ -99,10 +99,23 @@ function buildManifestBuffer(manifestPath, description) {
 function syncInstalledOverride(dataDir, buffers) {
   const overrideDir = path.join(dataDir, "i18n-override");
   fs.mkdirSync(overrideDir, { recursive: true });
-  fs.writeFileSync(path.join(overrideDir, "app-lang.json"), buffers.appLang);
-  fs.writeFileSync(path.join(overrideDir, "ext-lang.json"), buffers.extLang);
-  fs.writeFileSync(path.join(overrideDir, "default-slot-1.md"), buffers.defaultSlot1);
-  fs.writeFileSync(path.join(overrideDir, "manifest-meta.json"), buffers.manifestMeta);
+  const files = [
+    ["app-lang.json", buffers.appLang],
+    ["ext-lang.json", buffers.extLang],
+    ["default-slot-1.md", buffers.defaultSlot1],
+    ["manifest-meta.json", buffers.manifestMeta],
+  ];
+  for (const [name, buf] of files) {
+    const dest = path.join(overrideDir, name);
+    const tmp = `${dest}.qli-override.tmp`;
+    try {
+      fs.writeFileSync(tmp, buf);
+      fs.renameSync(tmp, dest);
+    } catch (err) {
+      safeUnlink(tmp);
+      throw err;
+    }
+  }
 }
 
 export async function applyLanguagePack({ softwareId, versionId, language, targetPath, simulateFailStep = null }) {
